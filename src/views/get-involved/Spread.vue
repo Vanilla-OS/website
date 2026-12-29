@@ -55,6 +55,21 @@ export default defineComponent({
         return {
             officialAssets: [
                 {
+                    to: "https://www.youtube.com/watch?v=vjlWv9rw7rE",
+                    extLink: true,
+                    type: 'clickable',
+                    icon: 'co_present',
+                    iconPack: 'mdi',
+                    title: 'Vanilla OS @ MiniDebConf Beijing 2026 - Beijing, China',
+                    description: 'Watch this talk at MiniDebConf Beijing 2026 to learn how Vanilla OS builds a cloud-native immutable desktop based on Debian.',
+                    badges: [
+                        {
+                            text: 'YouTube',
+                            color: 'red',
+                        }
+                    ]
+                },
+                {
                     to: "https://www.youtube.com/live/hv-bkYpHSbQ&t=621",
                     extLink: true,
                     type: 'clickable',
