@@ -4,12 +4,15 @@
       <img
         class="hero-image onFocus no-dark"
         data-focus-class="fadeInLeft"
+        loading="lazy"
+        fetchpriority="high"
         src="/assets/images/backgrounds/vos-reunion-laptop-frame.svg"
         alt="Vanilla OS 3 Reunion"
       />
       <img
         class="hero-image onFocus on-dark"
         data-focus-class="fadeInLeft"
+        loading="lazy"
         src="/assets/images/backgrounds/vos-reunion-laptop-frame-dark.svg"
         alt="Vanilla OS 3 Reunion"
       />
@@ -75,6 +78,7 @@
       <img
         class="hero-image onFocus"
         data-focus-class="fadeInRight"
+        loading="lazy"
         src="/assets/images/backgrounds/rnote.svg"
         alt="Work in an efficient workspace."
       />
@@ -117,6 +121,7 @@
       <img
         class="hero-image onFocus"
         data-focus-class="fadeInZoom"
+        loading="lazy"
         src="/assets/images/backgrounds/popular-games.svg"
         alt="Play your favorite video games."
       />
@@ -149,6 +154,7 @@
       <img
         class="hero-image onFocus"
         data-focus-class="fadeInRight"
+        loading="lazy"
         src="/assets/images/backgrounds/apx-console.svg"
         alt="Develop with maximum flexibility."
       />
@@ -188,7 +194,8 @@
       <img
         class="hero-image onFocus"
         data-focus-class="fadeIn"
-        src="/assets/images/backgrounds/apps-overview.png"
+        loading="lazy"
+        src="/assets/images/backgrounds/apps-overview.webp"
         alt="Access the largest set of apps."
       />
       <div class="hero-content">
@@ -205,6 +212,7 @@
       <img
         class="hero-image onFocus"
         data-focus-class="fadeInLeft"
+        loading="lazy"
         src="/assets/images/backgrounds/solid-circuit.svg"
         alt="Solid as a rock."
       />
@@ -236,12 +244,14 @@
       <img
         class="hero-image onFocus no-dark"
         data-focus-class="fadeInRight"
+        loading="lazy"
         src="/assets/images/backgrounds/vib-recipe.svg"
         alt="Solid as a rock."
       />
       <img
         class="hero-image onFocus on-dark"
         data-focus-class="fadeInRight"
+        loading="lazy"
         src="/assets/images/backgrounds/vib-recipe-dark.svg"
         alt="Solid as a rock."
       />
