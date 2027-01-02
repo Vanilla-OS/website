@@ -206,7 +206,7 @@
             class="btn btn--secondary"
             @click="setAmount(amount)"
           >
-            ${{ amount }}
+            €{{ amount }}
           </button>
           <input
             type="number"
@@ -219,13 +219,6 @@
         </div>
       </div>
       <form @submit.prevent="handleDonation">
-        <input type="hidden" name="business" value="billing@fabricators.ltd" />
-        <input
-          type="hidden"
-          id="paypalAmount"
-          name="amount"
-          :value="paypalAmount"
-        />
         <button
           type="submit"
           id="donateButton"
@@ -236,6 +229,9 @@
           <span id="donateText">{{ donateText }}</span>
         </button>
       </form>
+      <div class="text text--dimmed" v-if="donationAmount">
+        <small>You will enter the amount again on the PayPal page.</small>
+      </div>
       <template v-if="selectedBuild">
         <div class="flexList flexList--inline text text--dimmed">
           <small>{{ isoName }}</small>
@@ -365,7 +361,6 @@ const isArchitectureOpen = ref(false);
 const donationAmount = ref<number | null>(null);
 const donateText = ref("Please choose an option");
 const donateButtonDisabled = ref(true);
-const paypalAmount = ref("");
 
 const isoUrl = computed(() => selectedBuild.value?.Iso ?? "");
 const checksumUrl = computed(() => selectedBuild.value?.Sha256 ?? "");
@@ -420,7 +415,6 @@ const hasDonated = () => {
 
 const setAmount = (amount: number) => {
   donationAmount.value = amount;
-  paypalAmount.value = amount.toString();
   donateText.value = amount === 0 ? "Free Download" : "Donate and download";
   donateButtonDisabled.value = false;
 };
@@ -433,7 +427,6 @@ const checkDonation = () => {
     donateText.value = "Please choose an option";
     donateButtonDisabled.value = true;
   } else {
-    paypalAmount.value = donationAmount.value.toString();
     donateText.value =
       donationAmount.value === 0 ? "Free Download" : "Donate and download";
     donateButtonDisabled.value = false;
@@ -449,8 +442,7 @@ const handleDonation = () => {
     form.method = "post";
     form.target = "_blank";
     form.innerHTML = `
-      <input type="hidden" name="business" value="billing@fabricators.ltd" />
-      <input type="hidden" name="amount" value="${paypalAmount.value}" />
+      <input type="hidden" name="hosted_button_id" value="3KL5QFDRSVB8U" />
     `;
     document.body.appendChild(form);
     form.submit();
