@@ -189,7 +189,7 @@
                     href="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution Share-Alike 3.0
                     Unported License</a></p>
 
-            <p><img src="http://i.creativecommons.org/l/by-sa/3.0/88x31.png" alt="Creative Commons License"></p>
+            <p><img src="/assets/images/components/cc-by-sa.png" alt="Creative Commons License"></p>
 
             <h2 id="attribution">Attribution</h2>
 

@@ -49,6 +49,9 @@
               >Use of Cookies</router-link
             >
           </li>
+          <li>
+            <a href="/cookies-policy" data-consent-open>Cookie Preferences</a>
+          </li>
           <li><router-link :to="{ name: 'brand' }">Our Brand</router-link></li>
           <li>
             <router-link :to="{ name: 'get-involved-funding' }"

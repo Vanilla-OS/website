@@ -2,3 +2,5 @@
 **/pnpm-lock.yaml
 cache
 dist
+public/assets/js/consent.js
+public/assets/css/font-awesome.min.css

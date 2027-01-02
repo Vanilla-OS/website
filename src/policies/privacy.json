@@ -1,0 +1,307 @@
+{
+  "lastUpdatedLabel": "Last updated",
+  "lastUpdated": "2 January 2027",
+  "relatedDocument": {
+    "kind": "cookies",
+    "prefix": "For cookies read the",
+    "label": "Cookie Policy"
+  },
+  "sections": [
+    {
+      "id": "scope",
+      "title": "1. What this notice covers",
+      "paragraphs": [
+        "This notice explains, under article 13 of Regulation (EU) 2016/679 (GDPR), how FABRICATORS S.R.L. processes the personal data of those who use the site vanillaos.org.",
+        "Some data reach us from sources other than you: for those, this notice is also given under article 14 of the GDPR.",
+        "Sources of the data: the person, partners, public sources",
+        "Data we receive from these sources: From the donation platforms: name, email or username and amount of the donor, except for anonymous donations. From GitHub: public username and image of those who contribute to the project, shown on the contributors page.",
+        "This is the public website of one of our products, a free and open source operating system. The site is in English. You can read pages and articles and download the operating system. There are no accounts and no login."
+      ]
+    },
+    {
+      "id": "controller",
+      "title": "2. Data controller",
+      "paragraphs": [
+        "The data controller is FABRICATORS S.R.L.",
+        "Address: via Giovanni Pascoli, 10\n25020 Dello (BS)",
+        "Contact for questions about personal data: info@fabricators.ltd"
+      ]
+    },
+    {
+      "id": "data",
+      "title": "3. What data we process",
+      "list": [
+        "Technical data of the requests: they arrive on their own when you open a page of the site.",
+        "Statistical data on visits, use and performance of the site: they are collected automatically, only after you allow analytics.",
+        "Email address: you type it in the newsletter form.",
+        "Donation data: depending on the channel you choose, name, email or username and amount, or the data that the bank gives with the transfer. They reach us from the donation platform or the bank.",
+        "Public username and image of those who contribute to the project: they come from the service GitHub.",
+        "Choices made in the banner and, if you opened the donation page from the download page, a record that you opened it.",
+        "Donations. Donors can give with PayPal, bank transfer, cryptocurrency, Liberapay or GitHub Sponsors. PayPal always shows us name, email and amount. Liberapay and GitHub Sponsors allow anonymous donations: in that case we receive no data about the donor. If the donation is not anonymous, Liberapay shows us username and amount and GitHub Sponsors the username. With a bank transfer we receive the data that the bank gives in the transaction. We keep donation data for 10 years, as a legal obligation, because they become part of the company's accounts."
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "4. What happens when you use the site",
+      "paragraphs": [
+        "On one download page you choose an amount. If you choose not to donate, the download starts. If you choose to donate, our donation page on PayPal opens in a new tab. Payment data is entered there and not on this site. The cookie hasDonated remembers for 24 hours that the donation page was opened, and the download page then offers you the download.",
+        "You can also donate by bank transfer, in cryptocurrency or with Liberapay and GitHub Sponsors. These two platforms let you donate anonymously: in that case we receive no data about the donor. With PayPal, instead, we always see name, email and amount.",
+        "When you ask for the newsletter, you type your email address in the form. The form sends it straight to the service Mailchimp, which sends out the newsletter.",
+        "The contributors page shows the public username and the image of those who contribute to the project."
+      ]
+    },
+    {
+      "id": "purposes",
+      "title": "5. Purposes and legal bases",
+      "paragraphs": [
+        "Where the legal basis is legitimate interest, the interest pursued is this: Keeping the site running and safe from abuse.",
+        "Where we rely on consent, you have the right to withdraw it at any time, as easily as you gave it. Withdrawal does not make unlawful the processing done before it."
+      ],
+      "tables": [
+        {
+          "title": "Purposes",
+          "columns": ["Data", "Purpose", "Legal basis"],
+          "rows": [
+            [
+              "Technical data",
+              "To run and protect the site.",
+              "Legitimate interests, GDPR 6(1)(f)"
+            ],
+            [
+              "Invoices and accounting documents",
+              "To record donations in the company's accounts.",
+              "Legal obligation, GDPR 6(1)(c)"
+            ],
+            [
+              "Newsletter",
+              "To send the newsletter to those who ask for it.",
+              "Consent, GDPR 6(1)(a)"
+            ],
+            [
+              "Necessary cookies and tools",
+              "To make the site work and provide the service you ask for.",
+              "No consent needed, article 122 of the Italian Privacy Code"
+            ],
+            [
+              "Analytics cookies and tools",
+              "To measure visits and the use of the site.",
+              "Consent, GDPR 6(1)(a)"
+            ],
+            [
+              "Third-party content",
+              "To show functions and content provided by other services.",
+              "Consent, GDPR 6(1)(a)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "provision",
+      "title": "6. Whether you have to give your data",
+      "paragraphs": [
+        "Where data are required by law, giving them is mandatory: without them we cannot proceed.",
+        "Where we rely on consent, you are free not to give it: in that case the activities that need it must not be carried out.",
+        "Where we rely on legitimate interest, no law or contract obliges you to give the data; without them, however, the site may not work or we may be unable to answer you."
+      ]
+    },
+    {
+      "id": "recipients",
+      "title": "7. Who receives the data",
+      "paragraphs": [
+        "The server of the site is in our own infrastructure: no outside supplier hosts the site. One supplier stands in front of the server and receives the page requests. Another gives some pages public lists and images.",
+        "Other suppliers are involved only in some functions: the newsletter, when you send the form, and the donation, on the pages of the payment service. The suppliers of analytics and embedded content come into play only after you allow the matching category."
+      ],
+      "list": [
+        "Providers of email services.",
+        "Providers of payment services."
+      ],
+      "items": [
+        {
+          "title": "Cloudflare Web Analytics",
+          "description": "Cloudflare, Inc., United States. Measures the site's traffic and performance.",
+          "links": [
+            {
+              "label": "Cloudflare Privacy Policy",
+              "href": "https://www.cloudflare.com/privacypolicy/"
+            },
+            {
+              "label": "Web Analytics data collection",
+              "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/"
+            },
+            {
+              "label": "Cloudflare Web Analytics",
+              "href": "https://www.cloudflare.com/web-analytics/"
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare hosting and delivery",
+          "description": "Cloudflare, Inc., United States. Delivers the site to visitors through Cloudflare Tunnel and processes the technical data of the requests. It does not host the site.",
+          "links": [
+            {
+              "label": "Cloudflare Privacy Policy",
+              "href": "https://www.cloudflare.com/privacypolicy/"
+            }
+          ]
+        },
+        {
+          "title": "Discord",
+          "description": "Discord Netherlands BV, Netherlands. Shows the widget of the Discord server in the Community page."
+        },
+        {
+          "title": "GitHub",
+          "description": "GitHub, Inc., United States. Gives some pages the public lists of contributors, builds and updates, and the images of contributors and of some articles."
+        },
+        {
+          "title": "Google Analytics 4",
+          "description": "Google Ireland Limited. Measures visits and use of the site.",
+          "links": [
+            {
+              "label": "Google Privacy Policy",
+              "href": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Google data transfer frameworks",
+              "href": "https://policies.google.com/privacy/frameworks"
+            },
+            {
+              "label": "GA4 cookies",
+              "href": "https://support.google.com/analytics/answer/11397207"
+            },
+            {
+              "label": "Google Analytics opt-out browser add-on",
+              "href": "https://tools.google.com/dlpage/gaoptout"
+            }
+          ]
+        },
+        {
+          "title": "Mailchimp",
+          "description": "The Rocket Science Group LLC (Intuit Mailchimp), United States. Receives the email address typed in the newsletter form and sends the newsletter."
+        },
+        {
+          "title": "PayPal",
+          "description": "PayPal (Europe) S.à r.l. et Cie, S.C.A., Luxembourg. Opens in a new tab from the download page and handles the donation on its own pages."
+        },
+        {
+          "title": "YouTube embedded player",
+          "description": "Google Ireland Limited. Plays embedded videos.",
+          "links": [
+            {
+              "label": "Google Privacy Policy",
+              "href": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Google data transfer frameworks",
+              "href": "https://policies.google.com/privacy/frameworks"
+            },
+            {
+              "label": "How Google uses cookies",
+              "href": "https://policies.google.com/technologies/cookies"
+            },
+            {
+              "label": "Privacy Enhanced Mode",
+              "href": "https://support.google.com/youtube/answer/171780"
+            }
+          ]
+        },
+        {
+          "title": "vanillaos.org first-party storage",
+          "description": "FABRICATORS S.R.L., Italy. The cookie hasDonated remembers for 24 hours that the PayPal page was opened from the download page, so that the page then offers the download."
+        }
+      ]
+    },
+    {
+      "id": "transfers",
+      "title": "8. Transfers outside the European Economic Area",
+      "paragraphs": [
+        "Some transfers of data outside the European Economic Area rely on an adequacy decision of the European Commission (article 45 of the GDPR).",
+        "Some transfers of data outside the European Economic Area rely on the standard contractual clauses adopted by the European Commission (article 46 of the GDPR).",
+        "To get a copy of these safeguards, or to learn where they are available, use this contact: info@fabricators.ltd"
+      ],
+      "items": [
+        {
+          "title": "Cloudflare Web Analytics",
+          "description": "Cloudflare, Inc., United States. Adequacy decision (EU-US Data Privacy Framework), Standard contractual clauses."
+        },
+        {
+          "title": "Cloudflare hosting and delivery",
+          "description": "Cloudflare, Inc., United States. Adequacy decision (EU-US Data Privacy Framework), Standard contractual clauses."
+        },
+        {
+          "title": "GitHub",
+          "description": "GitHub, Inc., United States. Adequacy decision (EU-US Data Privacy Framework)."
+        },
+        {
+          "title": "Google Analytics 4",
+          "description": "Google Ireland Limited. Adequacy decision."
+        },
+        {
+          "title": "Mailchimp",
+          "description": "The Rocket Science Group LLC (Intuit Mailchimp), United States. Adequacy decision (EU-US Data Privacy Framework)."
+        },
+        {
+          "title": "YouTube embedded player",
+          "description": "Google Ireland Limited. Adequacy decision."
+        }
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "9. How long we keep the data",
+      "paragraphs": ["For cookies and similar tools, see the Cookie Policy."],
+      "tables": [
+        {
+          "title": "Periods",
+          "columns": ["Data", "Period"],
+          "rows": [
+            [
+              "Technical data",
+              "As long as needed to run and protect the site."
+            ],
+            ["Invoices and accounting documents", "10 years."],
+            ["Newsletter", "Until consent is withdrawn."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "title": "10. Cookies and similar tools",
+      "paragraphs": [
+        "The Cookie Policy describes the cookies and similar tools of this site."
+      ]
+    },
+    {
+      "id": "automated",
+      "title": "11. Automated decisions",
+      "paragraphs": [
+        "We do not make decisions based solely on automated processing, including profiling, which produce legal effects concerning you or similarly significantly affect you."
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "12. Your rights",
+      "paragraphs": [
+        "Right to object. Where we rely on legitimate interest, you can object at any time, on grounds relating to your particular situation. Where we process data for direct marketing, including related profiling, you can object at any time without giving reasons (article 21 of the GDPR).",
+        "If you believe that the processing of your data infringes the GDPR, you can lodge a complaint with the Garante per la protezione dei dati personali or with the supervisory authority of the member state where you habitually reside, where you work or where the alleged infringement took place (article 77 of the GDPR).",
+        "To exercise your rights, use this contact: info@fabricators.ltd",
+        "You are due an answer without undue delay and at the latest within one month of your request. That period can be extended by two months where necessary because of the complexity or number of requests: you are then told within the first month."
+      ],
+      "list": [
+        "Access: to know whether we process your data and to get a copy (article 15 of the GDPR).",
+        "Rectification: to correct inaccurate data and complete incomplete data (article 16 of the GDPR).",
+        "Erasure: to ask us to delete your data, in the cases provided for (article 17 of the GDPR).",
+        "Restriction: to ask us to restrict processing, in the cases provided for (article 18 of the GDPR).",
+        "Portability: to receive the data you provided in a structured format and pass them to another controller, where processing is automated and based on consent or a contract (article 20 of the GDPR)."
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "13. Changes to this notice",
+      "paragraphs": [
+        "We may update this notice. The date of the last update tells which version you are reading."
+      ]
+    }
+  ]
+}

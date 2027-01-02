@@ -18,65 +18,66 @@
 <body>
   <div id="app"></div>
   <script type="module" src="/src/entry-client.ts"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q1Y6VDX4V7"></script>
-  <script type='text/javascript'>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'G-Q1Y6VDX4V7', { 'anonymize_ip': true });
-
-    function gaStart() {
-      console.log('Analytics enabled due to user consent');
-      gtag('consent', 'update', {
-        'analytics_storage': 'granted'
-      });
-    }
-
-    function gaStop() {
-      console.log('Analytics disabled due to user choice');
-      gtag('consent', 'update', {
-        'analytics_storage': 'denied'
-      });
-    }
-  </script>
-
-  <script type="text/javascript">
-    var _iub = _iub || [];
-    _iub.csConfiguration = {
-      "adPersonalization": false,
-      "askConsentAtCookiePolicyUpdate": true,
-      "cookiePolicyInOtherWindow": true,
-      "countryDetection": true,
-      "enableLgpd": true,
-      "enableUspr": true,
-      "lang": "en",
-      "lgpdAppliesGlobally": false,
-      "perPurposeConsent": true,
-      "siteId": 3247819,
-      "cookiePolicyId": 64799216,
-      "cookiePolicyUrl": "https://vanillaos.org/cookies-policy",
-      "privacyPolicyUrl": "https://vanillaos.org/privacy-policy",
-      "privacyPolicyNoticeAtCollectionUrl": "https://vanillaos.org/privacy-policy",
-      "callback": {
-        "onConsentGiven": gaStart,
-        "onConsentRejected": gaStop
-      },
-      "banner": {
-        "acceptButtonDisplay": true,
-        "closeButtonRejects": true,
-        "customizeButtonDisplay": true,
-        "explicitWithdrawal": true,
-        "listPurposes": true,
-        "position": "float-bottom-center",
-        "rejectButtonDisplay": true,
-        "showPurposesToggles": true
-      }
+  <script>
+    window.policyMakerConfig = {
+      siteId: 'vanillaos',
+      revision: 1,
+      locale: 'en',
+      policyUrl: '/cookies-policy',
+      privacyUrl: '/privacy-policy',
+      services: [
+        {
+          id: 'donation',
+          name: 'Donation reminder',
+          category: 'necessary',
+          provider: 'FABRICATORS S.R.L.',
+          purpose: 'Remembers for a day that the PayPal page was opened from the download page.',
+          cookies: [{ name: 'hasDonated', duration: '24 hours' }]
+        },
+        {
+          id: 'ga4',
+          name: 'Google Analytics 4',
+          category: 'analytics',
+          provider: 'Google Ireland Limited',
+          purpose: 'Measures how the site is used.',
+          cookies: [
+            { name: '_ga', duration: '2 years' },
+            { name: '_ga_*', duration: '2 years' }
+          ],
+          adapter: { type: 'ga4', measurementId: 'G-Q1Y6VDX4V7', config: { anonymize_ip: true } }
+        },
+        {
+          id: 'cloudflare-web-analytics',
+          name: 'Cloudflare Web Analytics',
+          category: 'analytics',
+          provider: 'Cloudflare, Inc.',
+          purpose: 'Measures the traffic and performance of the site.'
+        },
+        {
+          id: 'discord',
+          name: 'Discord',
+          category: 'third-party',
+          provider: 'Discord Netherlands BV',
+          purpose: 'Shows who is online on our Discord server.'
+        },
+        {
+          id: 'youtube',
+          name: 'YouTube',
+          category: 'third-party',
+          provider: 'Google Ireland Limited',
+          purpose: 'Plays videos inside our articles.',
+          cookies: [
+            { name: 'YSC', duration: 'Until the browser is closed' },
+            { name: 'VISITOR_INFO1_LIVE', duration: '6 months' }
+          ]
+        }
+      ]
     };
   </script>
-  <script type="text/javascript" src="https://cs.iubenda.com/autoblocking/3247819.js"></script>
-  <script type="text/javascript" src="//cdn.iubenda.com/cs/gpp/stub.js"></script>
-  <script type="text/javascript" src="//cdn.iubenda.com/cs/iubenda_cs.js" charset="UTF-8" async></script>
+  <script src="/assets/js/consent.js" async></script>
+  <script type="text/plain" data-consent="analytics" data-service="cloudflare-web-analytics"
+    data-src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "800be590ea6d4213a025d729c999a8ed"}' async></script>
 
   <noscript>
     <br />

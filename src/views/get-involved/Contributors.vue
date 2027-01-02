@@ -36,12 +36,6 @@ export default defineComponent({
 
     const fetchContributorsData = async () => {
       try {
-        const cachedData = localStorage.getItem("contributorsData");
-        if (cachedData) {
-          contributors.value = JSON.parse(cachedData);
-          return;
-        }
-
         const contributorsResponse = await fetch(
           "https://raw.githubusercontent.com/Vanilla-OS/.github/main/contributors.json"
         );
@@ -54,10 +48,6 @@ export default defineComponent({
         contributors.value = contributorsData.filter(
           (contributor: Contributor) =>
             contributor.id !== 1607653 && contributor.id !== 49699333
-        );
-        localStorage.setItem(
-          "contributorsData",
-          JSON.stringify(contributors.value)
         );
       } catch (error) {
         console.error("Error fetching contributors:", error);

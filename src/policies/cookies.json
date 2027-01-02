@@ -1,0 +1,218 @@
+{
+  "lastUpdatedLabel": "Last updated",
+  "lastUpdated": "2 January 2027",
+  "relatedDocument": {
+    "kind": "privacy",
+    "prefix": "For personal data read the",
+    "label": "Privacy Policy"
+  },
+  "sections": [
+    {
+      "id": "controller",
+      "title": "1. Data controller",
+      "paragraphs": [
+        "The data controller is FABRICATORS S.R.L.",
+        "Contact for questions about personal data: info@fabricators.ltd",
+        "Your rights, complaints, the recipients of data and any transfers are described in the Privacy Policy."
+      ]
+    },
+    {
+      "id": "what",
+      "title": "2. What cookies and similar tools are",
+      "paragraphs": [
+        "Cookies are small text files that a site saves in your browser. Similar tools, such as local storage and session storage, keep information in a comparable way. In this policy the word cookie covers them all.",
+        "Under article 122 of the Italian Privacy Code (legislative decree 196/2003), technical tools, needed to transmit a communication or to provide the service you asked for, can be used without consent. The others need your consent.",
+        "We tell cookies apart by their purpose: technical ones are strictly needed to transmit a communication or to give you the service you ask for. The others are grouped by category."
+      ]
+    },
+    {
+      "id": "choices",
+      "title": "3. The banner",
+      "paragraphs": [
+        "The banner has a button to reject optional cookies.",
+        "If you close the banner with its close command, optional cookies stay rejected.",
+        "In the banner you can choose category by category."
+      ]
+    },
+    {
+      "id": "used",
+      "title": "4. Cookies in use",
+      "paragraphs": [
+        "The site uses its own tools to remember the choices made in the banner and the fact that the donation page was opened from the download page. It also uses analytics tools to measure visits, use and performance of the site, and third-party content to show a video and the widget of a chat server.",
+        "The analytics tools load only after you allow analytics. The video and the widget load only after you allow third-party content. Fonts and icons come from the site itself.",
+        "Necessary cookies: the law allows them without consent, because they serve to provide the service you ask for.",
+        "Analytics cookies: they measure how the site is used. The legal basis required is your consent.",
+        "Third-party content: features and content provided by other services. The legal basis required is your consent.",
+        "For cookies that are not technical the only legal basis allowed is consent: legitimate interest is not enough."
+      ],
+      "tables": [
+        {
+          "title": "Necessary",
+          "columns": ["Name", "Type", "Provider", "Purpose", "Duration"],
+          "rows": [
+            [
+              "pm_consent_*",
+              "Cookie",
+              "FABRICATORS S.R.L.",
+              "Records the consent choices.",
+              "6 months"
+            ],
+            [
+              "GitHub",
+              "External service",
+              "GitHub, Inc.",
+              "Gives some pages the public lists of contributors, builds and updates, and the images of contributors and of some articles.",
+              "Not applicable"
+            ],
+            [
+              "Mailchimp",
+              "External service",
+              "The Rocket Science Group LLC (Intuit Mailchimp)",
+              "Receives the email address typed in the newsletter form and sends the newsletter.",
+              "Not applicable"
+            ],
+            [
+              "hasDonated",
+              "Cookie",
+              "FABRICATORS S.R.L.",
+              "The cookie hasDonated remembers for 24 hours that the PayPal page was opened from the download page, so that the page then offers the download.",
+              "24 hours"
+            ]
+          ]
+        },
+        {
+          "title": "Analytics",
+          "columns": ["Name", "Type", "Provider", "Purpose", "Duration"],
+          "rows": [
+            [
+              "_ga",
+              "Cookie",
+              "Google Ireland Limited",
+              "Distinguishes users.",
+              "2 years"
+            ],
+            [
+              "_ga_Q1Y6VDX4V7",
+              "Cookie",
+              "Google Ireland Limited",
+              "Keeps the session state.",
+              "2 years"
+            ],
+            [
+              "Cloudflare Web Analytics",
+              "Network request",
+              "Cloudflare, Inc.",
+              "Measures the site's traffic and performance.",
+              "Not applicable"
+            ]
+          ]
+        },
+        {
+          "title": "Third-party content",
+          "columns": ["Name", "Type", "Provider", "Purpose", "Duration"],
+          "rows": [
+            [
+              "YSC",
+              "Cookie",
+              "Google Ireland Limited",
+              "Ensures requests in a session come from the user.",
+              "Until the browser is closed"
+            ],
+            [
+              "VISITOR_INFO1_LIVE",
+              "Cookie",
+              "Google Ireland Limited",
+              "Plays embedded videos.",
+              ""
+            ],
+            [
+              "Discord",
+              "External service",
+              "Discord Netherlands BV",
+              "Shows the widget of the Discord server in the Community page.",
+              "Not applicable"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parties",
+      "title": "5. Third parties",
+      "items": [
+        {
+          "title": "Cloudflare, Inc.",
+          "description": "Cloudflare Web Analytics",
+          "links": [
+            {
+              "label": "Cloudflare Privacy Policy",
+              "href": "https://www.cloudflare.com/privacypolicy/"
+            },
+            {
+              "label": "Web Analytics data collection",
+              "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/"
+            },
+            {
+              "label": "Cloudflare Web Analytics",
+              "href": "https://www.cloudflare.com/web-analytics/"
+            }
+          ]
+        },
+        {
+          "title": "Google Ireland Limited",
+          "description": "Google Analytics 4, YouTube embedded player",
+          "links": [
+            {
+              "label": "Google Privacy Policy",
+              "href": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Google data transfer frameworks",
+              "href": "https://policies.google.com/privacy/frameworks"
+            },
+            {
+              "label": "GA4 cookies",
+              "href": "https://support.google.com/analytics/answer/11397207"
+            },
+            {
+              "label": "Google Analytics opt-out browser add-on",
+              "href": "https://tools.google.com/dlpage/gaoptout"
+            },
+            {
+              "label": "How Google uses cookies",
+              "href": "https://policies.google.com/technologies/cookies"
+            },
+            {
+              "label": "Privacy Enhanced Mode",
+              "href": "https://support.google.com/youtube/answer/171780"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "title": "6. How to change your choice",
+      "paragraphs": [
+        "You have the right to withdraw consent at any time, as easily as you gave it. Withdrawal does not make unlawful the processing done before it.",
+        "You can reopen the preferences and change your choice from the link on the site.",
+        "You can view, block and delete cookies in your browser settings: the browser's help explains the steps. If you block technical cookies, parts of the site may not work.",
+        "The site cannot delete the cookies that other services save on their own domains: you can do so in your browser settings."
+      ]
+    },
+    {
+      "id": "consequences",
+      "title": "7. If you do not consent",
+      "paragraphs": [
+        "Without your consent, the cookies that need it must not be activated, and the features that depend on them may be unavailable."
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "8. Changes to this policy",
+      "paragraphs": [
+        "We may update this policy. The date of the last update tells which version you are reading."
+      ]
+    }
+  ]
+}
